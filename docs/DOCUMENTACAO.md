@@ -91,3 +91,9 @@ A aplicação utiliza Swagger/OpenAPI para documentação interativa da API:
 
 1. Acesse o Swagger UI: `http://localhost:8081/api/swagger-ui.html`
 2. Visualize a especificação OpenAPI: `http://localhost:8081/api/api-docs`
+
+Com o Swagger UI, você pode:
+- 📝 Explorar todos os endpoints disponíveis
+- 🔍 Visualizar modelos de dados e parâmetros
+- ⚡ Testar as APIs diretamente pelo navegador
+- 📥 Baixar a especificação OpenAPI
